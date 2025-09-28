@@ -1,5 +1,8 @@
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
+import { Button } from "@/components/ui/button";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 const NotFound = () => {
   const location = useLocation();
@@ -9,14 +12,36 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">404</h1>
-        <p className="mb-4 text-xl text-gray-600">Oops! Page not found</p>
-        <a href="/" className="text-blue-500 underline hover:text-blue-700">
-          Return to Home
-        </a>
+    <div className="min-h-screen flex flex-col">
+      <Header />
+      <div className="flex-1 flex items-center justify-center bg-cream-gradient">
+        <div className="text-center max-w-md mx-auto px-4">
+          <div className="mb-8">
+            <h1 className="text-6xl font-serif font-bold text-luxury mb-4">404</h1>
+            <h2 className="text-2xl font-serif text-luxury mb-4">Página não encontrada</h2>
+            <p className="text-muted-foreground mb-8">
+              A página que você está procurando não existe ou foi movida.
+            </p>
+          </div>
+          
+          <div className="space-y-4">
+            <Button 
+              className="btn-hero w-full"
+              onClick={() => window.location.href = '/'}
+            >
+              Voltar ao Início
+            </Button>
+            <Button
+              variant="outline"
+              className="w-full border-accent text-accent hover:bg-accent hover:text-accent-foreground"
+              onClick={() => window.open('https://wa.me/5511999999999?text=Olá! Não consegui encontrar uma página no site.', '_blank')}
+            >
+              Falar com Suporte
+            </Button>
+          </div>
+        </div>
       </div>
+      <Footer />
     </div>
   );
 };
