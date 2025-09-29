@@ -235,9 +235,9 @@ const HeroCarousel = () => {
         <img
           src={currentSlideData.image}
           alt={currentSlideData.title}
-          className="w-full h-full object-cover transition-all duration-1000"
+          className="w-full h-full object-cover transition-all duration-1000 saturate-110 contrast-110 brightness-105"
         />
-        <div className="absolute inset-0 bg-hero-gradient" />
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/60 via-primary/40 to-primary/70" />
       </div>
 
       {/* Content */}
