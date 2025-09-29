@@ -34,7 +34,7 @@ const NotFound = () => {
             <Button
               variant="outline"
               className="w-full border-accent text-accent hover:bg-accent hover:text-accent-foreground"
-              onClick={() => window.open('https://wa.me/5511999999999?text=Olá! Não consegui encontrar uma página no site.', '_blank')}
+              onClick={() => window.open('https://wa.me/5511910712121?text=Olá! Não consegui encontrar uma página no site.', '_blank')}
             >
               Falar com Suporte
             </Button>
