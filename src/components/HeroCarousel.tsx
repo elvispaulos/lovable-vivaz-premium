@@ -33,7 +33,7 @@ const slides: Slide[] = [
   {
     id: 1,
     image: hero1,
-    title: "Luxury Residence Moema",
+    title: "Luxury Residence teste",
     subtitle: "Lançamento",
     description: "Apartamentos sofisticados no coração da Zona Sul",
     bedrooms: "1 ou 2 quartos",
