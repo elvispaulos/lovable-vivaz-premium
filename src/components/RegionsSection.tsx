@@ -25,7 +25,7 @@ const regions: Region[] = [
     image: zonaSul,
     properties: 8,
     highlights: ["Vila Olímpia", "Moema", "Brooklin", "Santo Amaro"],
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse nos empreendimentos da Zona Sul"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse nos empreendimentos da Zona Sul"
   },
   {
     id: 2,
@@ -35,7 +35,7 @@ const regions: Region[] = [
     image: zonaLeste,
     properties: 12,
     highlights: ["Tatuapé", "Mooca", "Vila Prudente", "Penha"],
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse nos empreendimentos da Zona Leste"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse nos empreendimentos da Zona Leste"
   },
   {
     id: 3,
@@ -45,7 +45,7 @@ const regions: Region[] = [
     image: zonaNorte,
     properties: 6,
     highlights: ["Santana", "Freguesia do Ó", "Casa Verde", "Pirituba"],
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse nos empreendimentos da Zona Norte"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse nos empreendimentos da Zona Norte"
   },
   {
     id: 4,
@@ -55,7 +55,7 @@ const regions: Region[] = [
     image: zonaOeste,
     properties: 10,
     highlights: ["Vila Madalena", "Lapa", "Barra Funda", "Pinheiros"],
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse nos empreendimentos da Zona Oeste"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse nos empreendimentos da Zona Oeste"
   }
 ];
 
@@ -166,7 +166,7 @@ const RegionsSection = () => {
             </p>
             <Button
               className="bg-accent text-accent-foreground hover:bg-accent/90 px-8 py-4 text-lg font-semibold"
-              onClick={() => window.open('https://wa.me/5511910712121?text=Olá! Gostaria de falar com um consultor sobre imóveis', '_blank')}
+              onClick={() => window.open('https://wa.me/+5511910712121?text=Olá! Gostaria de falar com um consultor sobre imóveis', '_blank')}
             >
               Falar com Consultor
             </Button>

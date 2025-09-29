@@ -40,7 +40,7 @@ const slides: Slide[] = [
     location: "Moema, Zona Sul",
     features: ["Opção de varanda", "1 vaga", "Área de lazer completa"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Luxury Residence Moema"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Luxury Residence Moema"
   },
   {
     id: 2,
@@ -52,7 +52,7 @@ const slides: Slide[] = [
     location: "Vila Olímpia, Zona Sul",
     features: ["Varanda gourmet", "2 vagas", "Rooftop exclusivo"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Grand Tower Vila Olimpia"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Grand Tower Vila Olimpia"
   },
   {
     id: 3,
@@ -64,7 +64,7 @@ const slides: Slide[] = [
     location: "Tatuapé, Zona Leste",
     features: ["Opção de varanda", "Academia premium", "Coworking"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Elite Residence Tatuapé"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Elite Residence Tatuapé"
   },
   {
     id: 4,
@@ -76,7 +76,7 @@ const slides: Slide[] = [
     location: "Lapa, Zona Oeste",
     features: ["Com varanda", "1 vaga", "Piscina com raia"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Premium Park Lapa"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Premium Park Lapa"
   },
   {
     id: 5,
@@ -88,7 +88,7 @@ const slides: Slide[] = [
     location: "Santana, Zona Norte",
     features: ["Opção de varanda", "Spa", "Salão de festas"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Luxury Living Santana"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Luxury Living Santana"
   },
   {
     id: 6,
@@ -100,7 +100,7 @@ const slides: Slide[] = [
     location: "Vila Madalena, Zona Oeste",
     features: ["Varanda premium", "Pet place", "Bike sharing"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Sky Residence Vila Madalena"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Sky Residence Vila Madalena"
   },
   {
     id: 7,
@@ -112,7 +112,7 @@ const slides: Slide[] = [
     location: "Brooklin, Zona Sul",
     features: ["Academia completa", "Spa wellness", "Opção de varanda"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Fitness Tower Brooklin"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Fitness Tower Brooklin"
   },
   {
     id: 8,
@@ -124,7 +124,7 @@ const slides: Slide[] = [
     location: "Jardins, Zona Sul",
     features: ["Spa premium", "Sauna", "Massoterapia"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Wellness Residence Jardins"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Wellness Residence Jardins"
   },
   {
     id: 9,
@@ -136,7 +136,7 @@ const slides: Slide[] = [
     location: "Pinheiros, Zona Oeste",
     features: ["Salão de festas", "Bar premium", "Lounge"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Social Club Pinheiros"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Social Club Pinheiros"
   },
   {
     id: 10,
@@ -148,7 +148,7 @@ const slides: Slide[] = [
     location: "Faria Lima, Zona Sul",
     features: ["Coworking", "Salas de reunião", "Internet fibra"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Work Residence Faria Lima"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Work Residence Faria Lima"
   },
   {
     id: 11,
@@ -160,7 +160,7 @@ const slides: Slide[] = [
     location: "Mooca, Zona Leste",
     features: ["Playground premium", "Brinquedoteca", "Área kids"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Family Park Mooca"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Family Park Mooca"
   },
   {
     id: 12,
@@ -172,7 +172,7 @@ const slides: Slide[] = [
     location: "Itaim Bibi, Zona Sul",
     features: ["Concierge 24h", "Lobby premium", "Valet parking"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Grand Entrance Itaim"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Grand Entrance Itaim"
   },
   {
     id: 13,
@@ -184,7 +184,7 @@ const slides: Slide[] = [
     location: "Vila Nova Conceição, Zona Sul",
     features: ["Suíte master", "Walk-in closet", "Banheira premium"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Master Suite Vila Nova"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Master Suite Vila Nova"
   },
   {
     id: 14,
@@ -196,7 +196,7 @@ const slides: Slide[] = [
     location: "Perdizes, Zona Oeste",
     features: ["Garagem tech", "Carregador elétrico", "Sistema smart"],
     ctaText: "Conheça",
-    whatsappLink: "https://wa.me/5511910712121?text=Olá! Tenho interesse no Green Garage Perdizes"
+    whatsappLink: "https://wa.me/+5511910712121?text=Olá! Tenho interesse no Green Garage Perdizes"
   }
 ];
 

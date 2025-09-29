@@ -142,7 +142,7 @@ const Footer = () => {
             {/* WhatsApp CTA */}
             <Button
               className="btn-whatsapp w-full mt-6"
-              onClick={() => window.open('https://wa.me/5511910712121?text=Olá! Gostaria de mais informações sobre os imóveis.', '_blank')}
+              onClick={() => window.open('https://wa.me/+5511910712121?text=Olá! Gostaria de mais informações sobre os imóveis.', '_blank')}
             >
               <MessageSquare size={18} />
               Falar no WhatsApp

@@ -74,7 +74,7 @@ ${data.interest ? `Interesse: ${data.interest}` : ''}
 
 Mensagem: ${data.message}`;
 
-      const whatsappUrl = `https://wa.me/5511910712121?text=${encodeURIComponent(message)}`;
+      const whatsappUrl = `https://wa.me/+5511910712121?text=${encodeURIComponent(message)}`;
       
       // Create email link
       const emailSubject = data.interest ? `Interesse em ${data.interest}` : 'Contato - Site Luxury Imóveis';
@@ -133,7 +133,7 @@ ${data.message}`;
         <div className="flex flex-col gap-3">
           <Button
             className="btn-whatsapp"
-            onClick={() => window.open(`https://wa.me/5511910712121?text=Olá! Enviei o formulário pelo site e gostaria de mais informações.`, '_blank')}
+            onClick={() => window.open(`https://wa.me/+5511910712121?text=Olá! Enviei o formulário pelo site e gostaria de mais informações.`, '_blank')}
           >
             <MessageSquare size={20} />
             Continuar no WhatsApp
@@ -274,7 +274,7 @@ ${data.message}`;
             <Button
               type="button"
               className="btn-whatsapp"
-              onClick={() => window.open('https://wa.me/5511910712121?text=Olá! Gostaria de mais informações sobre os imóveis.', '_blank')}
+              onClick={() => window.open('https://wa.me/+5511910712121?text=Olá! Gostaria de mais informações sobre os imóveis.', '_blank')}
             >
               <MessageSquare size={18} />
               WhatsApp
